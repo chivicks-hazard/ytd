@@ -14,7 +14,7 @@ asarUnpack:
 win:
   executableName: ytd
 nsis:
-  artifactName: ${name}-${version}-.${ext}
+  artifactName: ${name}-${version}.${ext}
   shortcutName: ${productName}
   uninstallDisplayName: ${productName}
   createDesktopShortcut: always
@@ -41,5 +41,6 @@ npmRebuild: false
 publish:
   provider: generic
   url: https://example.com/auto-updates
-electronDownload:
-  mirror: https://npmmirror.com/mirrors/electron/
+# electronDownload:
+#   mirror: https://npmmirror.com/mirrors/electron/
+electronDist: node_modules/electron/dist
